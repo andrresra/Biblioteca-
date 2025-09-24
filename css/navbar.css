@@ -1,0 +1,13 @@
+nav {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    padding: lef 2px;
+    padding-top: 2px;
+    padding-right: px;
+    padding-bottom: 2px;
+    border: 2px;
+    border-color: #000000;
+    border-style: solid;
+    margin: 3.5px;
+}

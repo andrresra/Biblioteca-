@@ -1,0 +1,31 @@
+header {
+    padding: 2px;
+    background-color: #71dc74;
+    border-style: solid;
+    border-color: rgb(0, 0, 0);
+    border: 25px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    padding: lef 2px;
+    padding-top: 2px;
+    padding-right: px;
+    padding-bottom: 2px;
+    border: 2px;
+    border-color: #000000;
+    border-style: solid;
+    margin: 3.5px;
+
+}
+fieldset {
+    text-align:center;
+    background-color: rgb(170, 209, 131);
+}
+
+footer {
+    color: #71dc74;
+    
+}

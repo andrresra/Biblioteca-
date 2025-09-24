@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro libro</title>
+    <link rel="icon" href="/img/puerta-abierta.png" type="image/png">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="Quienes somos" style="background-color: rgb(106, 180, 140);padding: 12px;">Quienes somos</a>
+            <a href="Contactanos" style="background-color: rgb(106, 180, 140);padding: 12px;"> Contactanos </a>
+            <a href="Ayuda" style="background-color: rgb(106, 180, 140);padding: 12px;"> Ayuda </a>
+            <a href="Carrito" style="background-color: rgb(106, 180, 140);padding: 12px;"> Carrito </a>
+        </nav>
+    </header>
+    <fieldset>
+        <legend>
+            <h2><em>Registro libro</em></h2>
+        </legend>
+        <img src="/img/libreria-digital.png" alt=" " class="izquierda">
+        <main>
+            <section>
+                <form>
+                    <label for="titulo"></label>
+                    <input type="text"  id="titulo" placeholder="titulo" style="border-radius: 6px; border-color: #90ff17;"><br><br>
+                    <label for="autor"></label>
+                    <input type=" text"  id="autor" placeholder="autor" style="border-radius: 6px;border-color: #90ff17;"><br><br>
+                    <label for="editorial"></label>
+                    <input type="text"  id="editorial" placeholder="editorial" style="border-radius: 6px;border-color:#90ff17;"><br><br>
+                    <label for="paginas"></label>
+                    <input type="number"  id="paginas" placeholder="cantidad de paginas" style="border-radius: 6px;border-color: #90ff17;"><br><br>
+                    <label for="genero">genero</label>
+                    <select name="genero" id="genero">
+                        <option value="terror">terror</option>
+                        <option value="comedia">comedia</option>
+                        <option value="accion">accion</option>
+                        <option value="novela">novela</option>
+                    </select><br><br>
+                    <label for="Descripción"></label>
+                    <textarea name="Descripción" id="descripcion" placeholder="analisis"></textarea><br><br>
+                    <label for="fecha publicacion"></label>
+
+                    <input type="date" placeholder="Año publicacón"
+                        style="border-radius: 6px;border-color: #90ff17;"><br><br>
+                        <label for="img"></label>
+                    <input type="file"  id="img"
+                        style="border-radius: 6px;border-color: #90ff17;">
+                    <br>
+
+
+                    <input type="button" value="Guardar" style="border-radius: 4px; border-color: #000000;"><br><br>
+                     
+                    <input type="button" value="Anterior" style="border-radius: 15px; border-color: #000000"
+                        onclick="location.href='/components/Menu principal/Menu principal.html';">
+
+                </form>
+            </section>
+
+        </main>
+    </fieldset>
+    </header>
+<br><br>
+    <footer>
+
+        <header>
+            <nav>
+                <a
+                    style=" display: flex; align-items: center;list-style: none;background-color: #31ac36;border-color: #000000;">
+                    <a href="https://facebook.com" style="padding: 12px;"> Facebook</a>
+                    <a href="https://instagram.com" style="padding: 12px;">Instagram</a>
+                    <a href="https://www.tiktok.com" style="padding: 12px;">Tiktok</a>
+                    <a href="https://whatsApp.com" style="padding: 12px;">WhatsApp</a>
+            </nav>
+        </header>
+    </footer>
+    <script src="/javaScrip/registro libro.js"></script>
+</body>
+
+</html>

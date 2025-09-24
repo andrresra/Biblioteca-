@@ -1,0 +1,45 @@
+header {
+    padding: 2px;
+    background-color: #71dc74;
+    border-style: solid;
+    border-color: rgb(0, 0, 0);
+    border: 25px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    padding: lef 2px;
+    padding-top: 2px;
+    padding-right: px;
+    padding-bottom: 2px;
+    border: 2px;
+    border-color: #000000;
+    border-style: solid;
+    margin: 3.5px;
+
+}
+
+nav a {
+    text-decoration: none;
+    margin: auto;
+    color: rgba(0, 0, 0, 0.932);
+    
+}
+
+h1 {
+    text-align: center;
+    color: rgb(2, 2, 2);
+}
+
+fieldset {
+    text-align:center;
+    background-color: rgb(170, 209, 131);
+}
+
+footer {
+    color: #71dc74;
+    
+}
+
